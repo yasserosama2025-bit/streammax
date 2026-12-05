@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 2,
+  "updatedAt": "2026-12-05",
+  "apps": [
+    {
+      "app": "StreamMax",
+      "package": "com.streammax.app",
+      "versionCode": 43,
+      "versionName": "4.3",
+      "releaseTag": "v43",
+      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v43/StreamMax-v43.apk",
+      "apkSizeBytes": 5699762,
+      "publishedAt": "2026-12-05",
+      "changelog": [
+        "زر الرجوع بقى يرجع جوّه التطبيق: من أي شاشة أو إعداد للي قبلها، وميقفلش غير من الرئيسية.",
+        "رقم الإصدار بقى ظاهر جوه التطبيق تحت اسم المطوّر، وبيتقري من النسخة المتركّبة نفسها.",
+        "شاشة تشخيص في الإعدادات بتوضّح النسخة وإصدار أندرويد وآخر مرة اتضغط فيها رجوع."
+      ]
+    },
+    {
+      "app": "Remote Stream",
+      "package": "com.yasso.tvremote",
+      "versionCode": 11,
+      "versionName": "2.9",
+      "releaseTag": "remote-v11",
+      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v11/RemoteStream-v11.apk",
+      "apkSizeBytes": 1627830,
+      "publishedAt": "2026-12-05",
+      "changelog": [
+        "الشكل الجديد بالكامل: نفس تصميم الملف اللي بعته، وكل الشاشات بقت بنفس الستايل.",
+        "شريط تحت فيه الشاشات والريموت والأخيرة وحسابي.",
+        "شاشة الريموت بقت بالدايرة في النص والصوت والقنوات على الجنب.",
+        "ما الجديد في النسخة بقت بتطلع مرة بعد كل تحديث."
+      ]
+    }
+  ],
+  "app": "StreamMax",
+  "package": "com.streammax.app",
+  "versionCode": 43,
+  "versionName": "4.3",
+  "releaseTag": "v43",
+  "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v43/StreamMax-v43.apk",
+  "apkSizeBytes": 5699762,
+  "publishedAt": "2026-12-05",
+  "changelog": [
+    "زر الرجوع بقى يرجع جوّه التطبيق: من أي شاشة أو إعداد للي قبلها، وميقفلش غير من الرئيسية.",
+    "رقم الإصدار بقى ظاهر جوه التطبيق تحت اسم المطوّر، وبيتقري من النسخة المتركّبة نفسها.",
+    "شاشة تشخيص في الإعدادات بتوضّح النسخة وإصدار أندرويد وآخر مرة اتضغط فيها رجوع."
+  ]
+}
