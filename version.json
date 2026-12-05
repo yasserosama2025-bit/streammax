@@ -20,15 +20,16 @@
     {
       "app": "Remote Stream",
       "package": "com.yasso.tvremote",
-      "versionCode": 13,
-      "versionName": "3.1",
-      "releaseTag": "remote-v13",
-      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v13/24-RemoteStream-v13.apk",
-      "apkSizeBytes": 1631926,
+      "versionCode": 14,
+      "versionName": "3.2",
+      "releaseTag": "remote-v14",
+      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v14/26-RemoteStream-v14.apk",
+      "apkSizeBytes": 1644214,
       "publishedAt": "2026-12-05",
       "changelog": [
-        "اسم المطوّر بقى تحت رقم الإصدار في آخر قائمة الريموتات وفي \"عن التطبيق\".",
-        "إصلاح إن اسم المطوّر مكانش يظهر خالص في آخر قائمة الريموتات."
+        "تصميم جديد على البروتوتايب التالت",
+        "قسم التحديثات في الإعدادات: بحث يدوي عن تحديث وحالة الفحص التلقائي",
+        "التحديث ينزل جوه التطبيق ويكمّل على شاشة التثبيت"
       ]
     }
   ],
