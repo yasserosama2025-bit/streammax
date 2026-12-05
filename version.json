@@ -5,46 +5,44 @@
     {
       "app": "StreamMax",
       "package": "com.streammax.app",
-      "versionCode": 43,
-      "versionName": "4.3",
-      "releaseTag": "v43",
-      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v43/StreamMax-v43.apk",
-      "apkSizeBytes": 5699762,
+      "versionCode": 44,
+      "versionName": "4.4",
+      "releaseTag": "v44",
+      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v44/23-StreamMax-v44.apk",
+      "apkSizeBytes": 6001428,
       "publishedAt": "2026-12-05",
       "changelog": [
-        "زر الرجوع بقى يرجع جوّه التطبيق: من أي شاشة أو إعداد للي قبلها، وميقفلش غير من الرئيسية.",
-        "رقم الإصدار بقى ظاهر جوه التطبيق تحت اسم المطوّر، وبيتقري من النسخة المتركّبة نفسها.",
-        "شاشة تشخيص في الإعدادات بتوضّح النسخة وإصدار أندرويد وآخر مرة اتضغط فيها رجوع."
+        "التحديث بقى من جوه التطبيق: بتدوس تحميل، بينزّل النسخة الجديدة ويوريك نسبة التحميل، وبعدها بيفتح تثبيت أندرويد.",
+        "التطبيق بيتأكد إن الملف اللي نزّله هو نفسه ونفس رقم النسخة قبل ما يفتح التثبيت.",
+        "لو التحميل جوه التطبيق فشل، بيحوّلك على رابط التحميل في المتصفح."
       ]
     },
     {
       "app": "Remote Stream",
       "package": "com.yasso.tvremote",
-      "versionCode": 11,
-      "versionName": "2.9",
-      "releaseTag": "remote-v11",
-      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v11/RemoteStream-v11.apk",
-      "apkSizeBytes": 1627830,
+      "versionCode": 13,
+      "versionName": "3.1",
+      "releaseTag": "remote-v13",
+      "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/remote-v13/24-RemoteStream-v13.apk",
+      "apkSizeBytes": 1631926,
       "publishedAt": "2026-12-05",
       "changelog": [
-        "الشكل الجديد بالكامل: نفس تصميم الملف اللي بعته، وكل الشاشات بقت بنفس الستايل.",
-        "شريط تحت فيه الشاشات والريموت والأخيرة وحسابي.",
-        "شاشة الريموت بقت بالدايرة في النص والصوت والقنوات على الجنب.",
-        "ما الجديد في النسخة بقت بتطلع مرة بعد كل تحديث."
+        "اسم المطوّر بقى تحت رقم الإصدار في آخر قائمة الريموتات وفي \"عن التطبيق\".",
+        "إصلاح إن اسم المطوّر مكانش يظهر خالص في آخر قائمة الريموتات."
       ]
     }
   ],
   "app": "StreamMax",
   "package": "com.streammax.app",
-  "versionCode": 43,
-  "versionName": "4.3",
-  "releaseTag": "v43",
-  "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v43/StreamMax-v43.apk",
-  "apkSizeBytes": 5699762,
+  "versionCode": 44,
+  "versionName": "4.4",
+  "releaseTag": "v44",
+  "apkUrl": "https://github.com/yasserosama2025-bit/streammax/releases/download/v44/23-StreamMax-v44.apk",
+  "apkSizeBytes": 6001428,
   "publishedAt": "2026-12-05",
   "changelog": [
-    "زر الرجوع بقى يرجع جوّه التطبيق: من أي شاشة أو إعداد للي قبلها، وميقفلش غير من الرئيسية.",
-    "رقم الإصدار بقى ظاهر جوه التطبيق تحت اسم المطوّر، وبيتقري من النسخة المتركّبة نفسها.",
-    "شاشة تشخيص في الإعدادات بتوضّح النسخة وإصدار أندرويد وآخر مرة اتضغط فيها رجوع."
+    "التحديث بقى من جوه التطبيق: بتدوس تحميل، بينزّل النسخة الجديدة ويوريك نسبة التحميل، وبعدها بيفتح تثبيت أندرويد.",
+    "التطبيق بيتأكد إن الملف اللي نزّله هو نفسه ونفس رقم النسخة قبل ما يفتح التثبيت.",
+    "لو التحميل جوه التطبيق فشل، بيحوّلك على رابط التحميل في المتصفح."
   ]
 }
